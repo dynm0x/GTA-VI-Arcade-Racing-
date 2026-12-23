@@ -1,41 +1,22 @@
-# GTA VI: Arcade Racing — Prototype v0.1.0
+# GTA VI Arcade Racing — Real 3D Prototype v0.4.0
 
-An original, offline-friendly arcade racing prototype inspired by open-world street racing games. This is a fan-made prototype and is not affiliated with Rockstar Games or the Grand Theft Auto franchise. It uses original placeholder/vector car art and does not include GTA VI assets.
+This is a runnable Godot 4 project starter with a procedural 3D racing environment.
 
 ## Included
-- Third-person-style chase view with pseudo-3D road rendering
-- 5-car race field (player + 4 AI rivals)
-- 3-lap race and free-drive mode
-- Touch controls: steer, gas, brake, nitro
-- Speedometer, lap, position, timer
-- Lightweight canvas rendering, capped device pixel ratio for mobile performance
+- Real 3D scene (not pixel art or a 2D mockup)
+- Procedurally generated valley, lake, mountain silhouettes, trees and asphalt circuit
+- Starting grid and a simple 3D sports car
+- Chase camera
+- Keyboard controls (WASD / arrow keys)
+- On-screen touch controls (steer, gas, brake)
+- Warm cinematic daylight, sky, fog and filmic tonemapping
+- Mobile renderer preset
 
-## Important scope
-This is a first playable prototype, not a PS5-quality 3D game. Cars and scenery are currently drawn with lightweight canvas shapes. Police pursuits, real 3D car models, garage customization, story characters, and the full eight-track map are planned for later versions.
+## Run
+Open this folder in Godot 4.3 or newer and press Play (F6/F5). Main scene: `main.tscn`.
 
-## Build Android APK
-Requires Node.js 20 and Java 17.
+## Important limitations
+This is a playable 3D prototype foundation, not a finished GTA VI-quality game. Car and scenery meshes are procedural placeholder geometry; there are no licensed AAA assets, advanced vehicle physics, traffic AI, sound, or production-grade terrain. The visual direction is a scenic lakeside racing circuit with warm cinematic lighting. Replace placeholder meshes with optimized PBR assets as development continues.
 
-```bash
-npm install
-npx cap add android
-npx cap sync android
-```
-Then open `android/` in Android Studio and build:
-**Build > Build Bundle(s) / APK(s) > Build APK(s)**
-
-For an existing Android folder, use `npm run android:sync`.
-
-## Controls
-- Left / Right: steering
-- GAS: accelerate
-- BRAKE: slow down
-- N2O: nitro boost
-- Keyboard fallback: arrows/WASD and Space for nitro
-
-## Suggested next milestones
-1. Add proper 3D scene and optimized low-poly vehicle models.
-2. Add garage and selectable car roster.
-3. Add police pursuit and bounty system.
-4. Add track selection and five-lap option.
-5. Add repair/tuning parts and save progress.
+## Target device
+Designed as a lightweight starting point for Android/Mali-G57-class hardware. Test on the actual device; tune shadow distance, glow and geometry density if frame rate drops.
